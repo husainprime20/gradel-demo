@@ -1,0 +1,6 @@
+{
+  "name": "Vortex",
+  "description": "An offline-first, glassmorphic math equation solver powered by ML Kit and mathematical symmetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
